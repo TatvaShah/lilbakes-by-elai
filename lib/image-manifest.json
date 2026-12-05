@@ -1,0 +1,204 @@
+{
+ "/images/logo.jpg": {
+  "w": 938,
+  "h": 938,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   938
+  ],
+  "base": "/images/_opt/logo.86a793f28b",
+  "stamp": "86a793f28b"
+ },
+ "/images/og-photo.jpg": {
+  "w": 480,
+  "h": 630,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/og-photo.ec94ca153a",
+  "stamp": "ec94ca153a"
+ },
+ "/images/post-1.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-1.33a06277e2",
+  "stamp": "33a06277e2"
+ },
+ "/images/post-10.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-10.c4636398b2",
+  "stamp": "c4636398b2"
+ },
+ "/images/post-11.jpg": {
+  "w": 1290,
+  "h": 1720,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1290
+  ],
+  "base": "/images/_opt/post-11.4ecf16cbf7",
+  "stamp": "4ecf16cbf7"
+ },
+ "/images/post-12.jpg": {
+  "w": 480,
+  "h": 854,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-12.d3288c3000",
+  "stamp": "d3288c3000"
+ },
+ "/images/post-2.jpg": {
+  "w": 1080,
+  "h": 1440,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080
+  ],
+  "base": "/images/_opt/post-2.aeb034f362",
+  "stamp": "aeb034f362"
+ },
+ "/images/post-3.jpg": {
+  "w": 1216,
+  "h": 1296,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1200,
+   1216
+  ],
+  "base": "/images/_opt/post-3.10778d3546",
+  "stamp": "10778d3546"
+ },
+ "/images/post-4.jpg": {
+  "w": 1168,
+  "h": 1360,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   640,
+   750,
+   828,
+   1080,
+   1168
+  ],
+  "base": "/images/_opt/post-4.7852aa4404",
+  "stamp": "7852aa4404"
+ },
+ "/images/post-5.jpg": {
+  "w": 480,
+  "h": 853,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-5.ec6ad45967",
+  "stamp": "ec6ad45967"
+ },
+ "/images/post-6.jpg": {
+  "w": 480,
+  "h": 853,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-6.e8fab00346",
+  "stamp": "e8fab00346"
+ },
+ "/images/post-7.jpg": {
+  "w": 480,
+  "h": 853,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-7.d12af34952",
+  "stamp": "d12af34952"
+ },
+ "/images/post-8.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-8.d6c9cd37aa",
+  "stamp": "d6c9cd37aa"
+ },
+ "/images/post-9.jpg": {
+  "w": 480,
+  "h": 852,
+  "widths": [
+   96,
+   128,
+   256,
+   384,
+   480
+  ],
+  "base": "/images/_opt/post-9.924c698e8b",
+  "stamp": "924c698e8b"
+ }
+}
